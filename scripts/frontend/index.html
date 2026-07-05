@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robo Advisor - 智能股票推荐</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>智能股票推荐系统</h1>
+            <p class="subtitle" id="subtitle">更新时间：--</p>
+        </header>
+
+        <section class="main-content">
+            <!-- 历史推荐区域 -->
+            <div class="history-section">
+                <div id="historyLoading" class="loading" style="display: none;">
+                    <div class="spinner"></div>
+                    <span>加载历史数据...</span>
+                </div>
+                <div id="historyList" class="history-list">
+                    <p class="empty-message">暂无历史数据</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[Unit]
+Description=Robo Advisor Precompute Service
+After=network.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/path/to/robo-advisor
+Environment="PYTHONPATH=/path/to/robo-advisor"
+EnvironmentFile=/path/to/robo-advisor/.env
+ExecStart=/usr/bin/python3 -m robo_advisor.precompute --mode daily
+StandardOutput=append:/path/to/robo-advisor/logs/precompute.log
+StandardError=append:/path/to/robo-advisor/logs/precompute.log
+
+[Install]
+WantedBy=multi-user.target

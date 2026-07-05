@@ -1,0 +1,10 @@
+[Unit]
+Description=Robo Advisor Daily Precompute Timer
+Requires=robo-advisor-precompute.service
+
+[Timer]
+OnCalendar=Mon-Fri *-*-* 18:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

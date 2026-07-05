@@ -1,0 +1,21 @@
+[project]
+name = "robo-advisor"
+version = "1.0.0"
+description = "A short-term ranking system for stock recommendations."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+live = ["tushare"]
+
+[project.scripts]
+robo-advisor = "robo_advisor.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"robo_advisor" = "scripts/backend"}
+packages = ["robo_advisor"]
